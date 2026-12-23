@@ -28,4 +28,4 @@ TypeScript, React, Next.js, Tailwind CSS, Node.js com Fastify, PostgreSQL no Sup
 
 ## Contato
 
-Tem um projeto pequeno parado? Escreva para [yanunesxz@gmail.com](mailto:yanunesxz@gmail.com) e conte o que precisa.
+Tem um projeto pequeno parado? [Conte o que precisa no site da CPDTech](https://www.cpdtech.com.br/?utm_source=github#contato). São quatro perguntas rápidas, e a resposta chega no seu WhatsApp.
