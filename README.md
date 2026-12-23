@@ -1,34 +1,31 @@
 # Yan Nunes
 
-Faço sistemas para indústria e distribuição: o pedido do representante entra no ERP sem ninguém redigitar, a venda tem dono e a reclamação tem prazo.
+Sou desenvolvedor e faço projetos pequenos, sob demanda, pela minha empresa, a [CPDTech](https://cpdtech.com.br). Fiz o app de pedidos dos representantes e o site novo de uma confecção, os dois em uso.
 
-Trabalho nisso pela [CPDTech](https://cpdtech.com.br) e estudo na FAMINAS.
+Também cuido de marketplace, loja online e atendimento no dia a dia, então conheço a operação por dentro. Estudo na FAMINAS.
 
-## Veja funcionando
+## O que você pode me pedir
 
-Demonstrações abertas, com dados fictícios e sem cadastro.
-
-| Sistema | O que resolve |
+| Serviço | O que muda para você |
 | --- | --- |
-| [CPD Pedidos](https://www.cpdtech.com.br/demo/pedidos) | O representante tira o pedido no celular, com ou sem internet |
-| [CPD CRM](https://www.cpdtech.com.br/demo/crm) | Cada negociação com dono e próximo passo |
-| [CPD SAC](https://www.cpdtech.com.br/demo/sac) | A reclamação vira um caso com prazo |
-| [CPD Marketing](https://www.cpdtech.com.br/demo/marketing) | Quanto custa cada cliente novo, por canal |
-| [CPD Radar de Preços](https://www.cpdtech.com.br/demo/radar) | Quem anuncia abaixo do preço mínimo aparece todo dia, com prova |
+| Site | Deixa claro o que você vende e como o cliente fala com você |
+| Automação de tarefa repetida | Tira da sua mão o trabalho que se repete todo dia |
+| Integração entre sistemas | ERP, WhatsApp, marketplace e planilha conversam, para você não digitar a mesma coisa duas vezes |
+| Ajuste em sistema que já existe | Resolve o que atrapalha sem trocar o sistema que a equipe já conhece |
+
+## Sistemas para testar
+
+Demonstrações da CPDTech, com dados fictícios e sem cadastro: [Pedidos](https://www.cpdtech.com.br/demo/pedidos), [CRM](https://www.cpdtech.com.br/demo/crm), [Atendimento](https://www.cpdtech.com.br/demo/sac), [Marketing](https://www.cpdtech.com.br/demo/marketing) e [Radar de Preços](https://www.cpdtech.com.br/demo/radar).
 
 ## Código aberto
 
-- [SystemDesing](https://github.com/Yanunesxz/SystemDesing): o padrão de visual, dados e segurança que uso nos sistemas, com o motivo de cada decisão registrado.
-- [foodfast-lgpd](https://github.com/Yanunesxz/foodfast-lgpd): trabalho em grupo da faculdade sobre LGPD e pagamento, com dois simuladores. [Abrir no navegador](https://foodfast-lgpd.vercel.app).
+- [Padrão CPDTech](https://github.com/Yanunesxz/SystemDesing): as regras de visual, dados e segurança dos meus projetos, com o motivo de cada decisão.
+- [FoodFast e a LGPD](https://github.com/Yanunesxz/foodfast-lgpd): trabalho em grupo da faculdade sobre dados de pagamento, com dois simuladores. [Abrir no navegador](https://foodfast-lgpd.vercel.app).
 
-## Com o que trabalho
+## Tecnologias
 
-- **Telas:** TypeScript, React, Next.js e Tailwind CSS
-- **Servidor e dados:** Node.js com Fastify, PostgreSQL no Supabase e Python
-- **Testes e publicação:** Vitest, GitHub Actions, Vercel e Railway
-
-Programo com apoio de IA (Claude Code), e isso aparece no histórico dos commits.
+TypeScript, React, Next.js, Tailwind CSS, Node.js com Fastify, PostgreSQL no Supabase e Python. Testes com Vitest, publicação na Vercel e no Railway. Programo com apoio de IA (Claude Code).
 
 ## Contato
 
-[yanunesxz@gmail.com](mailto:yanunesxz@gmail.com) · [cpdtech.com.br](https://cpdtech.com.br)
+Tem um projeto pequeno parado ou procura um desenvolvedor para o time? Escreva para [yanunesxz@gmail.com](mailto:yanunesxz@gmail.com) e conte o que precisa.
