@@ -1,46 +1,34 @@
-<div align="center" style="background-color:#000000; padding: 20px; border-radius: 10px; color: #00FF00; font-family: monospace;">
+# Yan Nunes
 
-# <span style="color:#00FF00;">YAN NUNES</span>  
-### <span style="color:#00FF00;">• Aspirante a programador</span>
+Faço sistemas para indústria e distribuição: o pedido do representante entra no ERP sem ninguém redigitar, a venda tem dono e a reclamação tem prazo.
 
----
+Trabalho nisso pela [CPDTech](https://cpdtech.com.br) e estudo na FAMINAS.
 
-🧑‍💻 **Sobre mim:**
+## Veja funcionando
 
-- 👨‍🎓 Estudante no <strong>SENAI</strong> — em busca de aprender e criar <strong>projetos reais</strong>
-- 🖥️ Explorando o mundo da programação com paixão
-- 💬 Gosto de estar no meio social, trocar ideias e aprender com os outros
-- 🎯 Foco em evoluir e transformar ideias em realidade
+Demonstrações abertas, com dados fictícios e sem cadastro.
 
----
+| Sistema | O que resolve |
+| --- | --- |
+| [CPD Pedidos](https://www.cpdtech.com.br/demo/pedidos) | O representante tira o pedido no celular, com ou sem internet |
+| [CPD CRM](https://www.cpdtech.com.br/demo/crm) | Cada negociação com dono e próximo passo |
+| [CPD SAC](https://www.cpdtech.com.br/demo/sac) | A reclamação vira um caso com prazo |
+| [CPD Marketing](https://www.cpdtech.com.br/demo/marketing) | Quanto custa cada cliente novo, por canal |
+| [CPD Radar de Preços](https://www.cpdtech.com.br/demo/radar) | Quem anuncia abaixo do preço mínimo aparece todo dia, com prova |
 
-## 🧠 Tecnologias que tenho conhecimento
+## Código aberto
 
-<div style="padding: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="html5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="css3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python" />
-</div>
+- [SystemDesing](https://github.com/Yanunesxz/SystemDesing): o padrão de visual, dados e segurança que uso nos sistemas, com o motivo de cada decisão registrado.
+- [foodfast-lgpd](https://github.com/Yanunesxz/foodfast-lgpd): trabalho em grupo da faculdade sobre LGPD e pagamento, com dois simuladores. [Abrir no navegador](https://foodfast-lgpd.vercel.app).
 
-## 📖 Tecnologias que estou aprendendo e aprimorando
+## Com o que trabalho
 
-<div style="padding: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50" alt="github" />
-</div>
+- **Telas:** TypeScript, React, Next.js e Tailwind CSS
+- **Servidor e dados:** Node.js com Fastify, PostgreSQL no Supabase e Python
+- **Testes e publicação:** Vitest, GitHub Actions, Vercel e Railway
 
----
+Programo com apoio de IA (Claude Code), e isso aparece no histórico dos commits.
 
-## 🧩 Repositórios em destaque
+## Contato
 
-🚀 Projetos práticos criados no curso SENAI e por conta própria para ganhar experiência de verdade!
-
-🔗 <a href="https://github.com/Yanunesxz?tab=repositories" style="color:#00FF00;">Veja meus projetos aqui</a>
-
----
-
-## 🌐 Contato
-
-📬 <strong>Email:</strong> <a href="mailto:yanunesxz@gmail.com" style="color:#00FF00;">yanunesxz@gmail.com</a>
-
-</div>
+[yanunesxz@gmail.com](mailto:yanunesxz@gmail.com) · [cpdtech.com.br](https://cpdtech.com.br)
