@@ -2,7 +2,7 @@
 
 Sou desenvolvedor e faço projetos pequenos, sob demanda, pela minha empresa, a [CPDTech](https://cpdtech.com.br). Fora dela, fiz o app de pedidos dos representantes e o site novo de uma confecção, os dois em uso.
 
-Também cuido de marketplace, loja online e atendimento no dia a dia, então conheço a operação por dentro. Estudo na FAMINAS.
+Também cuido de marketplace, loja online e atendimento no dia a dia, então conheço a operação por dentro. Sou técnico formado pelo SENAI.
 
 ## O que você pode me pedir
 
@@ -24,7 +24,7 @@ Demonstrações da CPDTech, com dados fictícios e sem cadastro: [Pedidos](https
 
 ## Tecnologias
 
-TypeScript, React, Next.js, Tailwind CSS, Node.js com Fastify, PostgreSQL no Supabase e Python. Testes com Vitest, publicação na Vercel e no Railway. Programo com apoio de IA (Claude Code).
+TypeScript, React, Next.js, Tailwind CSS, Node.js com Fastify, PostgreSQL no Supabase e Python. Testes com Vitest, publicação na Vercel e no Railway. Programo com apoio de IA.
 
 ## Contato
 
