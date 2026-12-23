@@ -19,7 +19,7 @@ Demonstrações abertas, com dados fictícios e sem cadastro.
 ## Código aberto
 
 - [SystemDesing](https://github.com/Yanunesxz/SystemDesing): o padrão de visual, dados e segurança que uso nos sistemas, com o motivo de cada decisão registrado.
-- [foodfast-lgpd](https://github.com/Yanunesxz/foodfast-lgpd): trabalho em grupo da faculdade sobre LGPD e pagamento, com dois simuladores que rodam no navegador.
+- [foodfast-lgpd](https://github.com/Yanunesxz/foodfast-lgpd): trabalho em grupo da faculdade sobre LGPD e pagamento, com dois simuladores. [Abrir no navegador](https://foodfast-lgpd.vercel.app).
 
 ## Com o que trabalho
 
