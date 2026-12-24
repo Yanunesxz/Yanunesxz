@@ -1,6 +1,8 @@
 # Yan Nunes
 
-Sou desenvolvedor e faço projetos pequenos, sob demanda, pela minha empresa, a [CPDTech](https://cpdtech.com.br). Fora dela, fiz o app de pedidos dos representantes e o site novo de uma confecção, os dois em uso.
+Sou desenvolvedor e faço projetos pequenos e grandes pela minha empresa, a [CPDTech](https://cpdtech.com.br). Não ofereço uma solução só porque o mercado está usando: olho a sua realidade primeiro e adapto a melhor forma de resolver o seu problema.
+
+Fora da CPDTech, fiz o app de pedidos dos representantes e o site novo de uma confecção, os dois em uso.
 
 Também cuido de marketplace, loja online e atendimento no dia a dia, então conheço a operação por dentro. Sou técnico formado pelo SENAI.
 
