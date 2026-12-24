@@ -1,10 +1,20 @@
 # Yan Nunes
 
-Sou desenvolvedor e faço projetos pequenos e grandes pela minha empresa, a [CPDTech](https://cpdtech.com.br). Não ofereço uma solução só porque o mercado está usando: olho a sua realidade primeiro e adapto a melhor forma de resolver o seu problema.
+Sou desenvolvedor e faço projetos pequenos e grandes, personalizados para cada empresa. Presto serviço pela minha empresa, a [CPDTech](https://cpdtech.com.br).
+
+Não ofereço uma solução só porque o mercado está usando: olho a sua realidade primeiro e adapto a melhor forma de resolver o seu problema.
 
 Fora da CPDTech, fiz o app de pedidos dos representantes e o site novo de uma confecção, os dois em uso.
 
 Também cuido de marketplace, loja online e atendimento no dia a dia, então conheço a operação por dentro. Sou técnico formado pelo SENAI.
+
+## Como eu trabalho
+
+O sistema tem que se ajustar ao jeito que a sua equipe trabalha, não o contrário.
+
+1. **Entendo a sua realidade:** como você faz hoje, o que já usa e onde o trabalho trava.
+2. **Escolho o caminho com você:** ajustar o que existe, ligar um sistema no outro ou fazer do zero.
+3. **Personalizo a solução** para a sua empresa, seja um ajuste pequeno ou um sistema inteiro.
 
 ## O que você pode me pedir
 
