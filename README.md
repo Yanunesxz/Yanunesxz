@@ -15,11 +15,17 @@ Também cuido de marketplace, loja online e atendimento no dia a dia, então con
 
 ## Sistemas para testar
 
-Demonstrações da CPDTech, com dados fictícios e sem cadastro: [Pedidos](https://www.cpdtech.com.br/demo/pedidos), [CRM](https://www.cpdtech.com.br/demo/crm), [Atendimento](https://www.cpdtech.com.br/demo/sac), [Marketing](https://www.cpdtech.com.br/demo/marketing) e [Radar de Preços](https://www.cpdtech.com.br/demo/radar).
+Demonstrações da CPDTech, com dados fictícios e sem cadastro:
+
+- [Pedidos](https://www.cpdtech.com.br/demo/pedidos): o representante tira o pedido no celular, com ou sem internet.
+- [CRM](https://www.cpdtech.com.br/demo/crm): mostra quem parou de comprar e para quem ligar hoje.
+- [Atendimento](https://www.cpdtech.com.br/demo/sac): cada reclamação ou troca vira um caso com prazo.
+- [Marketing](https://www.cpdtech.com.br/demo/marketing): mostra quanto custa cada cliente novo, por canal de anúncio.
+- [Radar de Preços](https://www.cpdtech.com.br/demo/radar): mostra quem anuncia abaixo do preço mínimo, com prova.
+- [Loja virtual](https://www.cpdtech.com.br/demo/sites): a loja da marca na internet, com o painel de pedidos e estoque.
 
 ## Código aberto
 
-- [Padrão CPDTech](https://github.com/Yanunesxz/SystemDesing): as regras de visual, dados e segurança dos meus projetos, com o motivo de cada decisão.
 - [FoodFast e a LGPD](https://github.com/Yanunesxz/foodfast-lgpd): trabalho em grupo da faculdade sobre dados de pagamento, com dois simuladores. [Abrir no navegador](https://foodfast-lgpd.vercel.app).
 
 ## Tecnologias
