@@ -11,7 +11,8 @@ Também cuido de marketplace, loja online e atendimento no dia a dia, então con
 | Site | Deixa claro o que você vende e como o cliente fala com você |
 | Automação de tarefa repetida | Tira da sua mão o trabalho que se repete todo dia |
 | Integração entre sistemas | ERP, WhatsApp, marketplace e planilha conversam, para você não digitar a mesma coisa duas vezes |
-| Ajuste em sistema que já existe | Resolve o que atrapalha sem trocar o sistema que a equipe já conhece |
+| Ajuste no código de site ou sistema que já existe | Corrige o que atrapalha sem trocar o sistema que a equipe já conhece |
+| Revisão de segurança do seu sistema | Mostra quem vê o que não devia, senha ou chave exposta e o que consertar primeiro |
 
 ## Sistemas para testar
 
@@ -28,4 +29,4 @@ TypeScript, React, Next.js, Tailwind CSS, Node.js com Fastify, PostgreSQL no Sup
 
 ## Contato
 
-Tem um projeto pequeno parado? [Conte o que precisa no site da CPDTech](https://www.cpdtech.com.br/?utm_source=github#contato). São quatro perguntas rápidas, e a resposta chega no seu WhatsApp.
+Tem um projeto pequeno parado? [Conte o que precisa no site da CPDTech](https://www.cpdtech.com.br/?utm_source=github&utm_medium=perfil#contato). São quatro perguntas rápidas, e a resposta chega no seu WhatsApp. A revisão de segurança é feita só em sistema seu, com a sua autorização por escrito.
