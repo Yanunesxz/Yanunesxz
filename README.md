@@ -4,6 +4,45 @@ Sou desenvolvedor e faço projetos pequenos e grandes, personalizados para cada 
 
 Não ofereço uma solução só porque o mercado está usando: olho a sua realidade primeiro e adapto a melhor forma de resolver o seu problema.
 
+## Sistemas para testar
+
+Demonstrações da CPDTech, com dados fictícios. Cada teste tem 3 passos e não pede cadastro.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.cpdtech.com.br/demo/pedidos?utm_source=github"><img src="https://www.cpdtech.com.br/telas/pedidos-claro-1280.webp" alt="Celular com um pedido pronto para enviar"></a><br>
+<a href="https://www.cpdtech.com.br/demo/pedidos?utm_source=github"><b>Pedidos</b></a><br>Tire o pedido no celular, até sem internet.
+</td>
+<td width="50%" valign="top">
+<a href="https://www.cpdtech.com.br/demo/crm?utm_source=github"><img src="https://www.cpdtech.com.br/telas/crm-claro-1280.webp" alt="Lista de clientes para ligar hoje"></a><br>
+<a href="https://www.cpdtech.com.br/demo/crm?utm_source=github"><b>CRM</b></a><br>Ache quem parou de comprar.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.cpdtech.com.br/demo/sac?utm_source=github"><img src="https://www.cpdtech.com.br/telas/sac-claro-1280.webp" alt="Reclamação de cliente com prazo e responsável"></a><br>
+<a href="https://www.cpdtech.com.br/demo/sac?utm_source=github"><b>Atendimento</b></a><br>Dê prazo e responsável a cada reclamação.
+</td>
+<td width="50%" valign="top">
+<a href="https://www.cpdtech.com.br/demo/radar?utm_source=github"><img src="https://www.cpdtech.com.br/telas/radar-claro-1280.webp" alt="Anúncio abaixo do preço mínimo"></a><br>
+<a href="https://www.cpdtech.com.br/demo/radar?utm_source=github"><b>Radar de Preços</b></a><br>Ache quem vende abaixo do preço mínimo.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.cpdtech.com.br/demo/marketing?utm_source=github"><img src="https://www.cpdtech.com.br/telas/marketing-claro-1280.webp" alt="Custo por cliente novo em cada canal de anúncio"></a><br>
+<a href="https://www.cpdtech.com.br/demo/marketing?utm_source=github"><b>Marketing</b></a><br>Veja quanto custa um cliente novo.
+</td>
+<td width="50%" valign="top">
+<a href="https://www.cpdtech.com.br/demo/sites?utm_source=github"><img src="https://www.cpdtech.com.br/telas/sites-claro-1280.webp" alt="Página de produto de uma loja virtual"></a><br>
+<a href="https://www.cpdtech.com.br/demo/sites?utm_source=github"><b>Loja virtual</b></a><br>Compre e veja o pedido chegar.
+</td>
+</tr>
+</table>
+
+## Sobre mim
+
 Fora da CPDTech, fiz o app de pedidos dos representantes e o site novo de uma confecção, os dois em uso.
 
 Também cuido de marketplace, loja online e atendimento no dia a dia, então conheço a operação por dentro. Sou técnico formado pelo SENAI.
@@ -24,17 +63,6 @@ O sistema tem que se ajustar ao jeito que a sua equipe trabalha, não o contrár
 | Automação de tarefa repetida | Tira da sua mão o trabalho que se repete todo dia |
 | Integração entre sistemas | ERP, WhatsApp, marketplace e planilha conversam, para você não digitar a mesma coisa duas vezes |
 | Ajuste em sistema que já existe | Resolve o que atrapalha sem trocar o sistema que a equipe já conhece |
-
-## Sistemas para testar
-
-Demonstrações da CPDTech, com dados fictícios e sem cadastro:
-
-- [Pedidos](https://www.cpdtech.com.br/demo/pedidos): o representante tira o pedido no celular, com ou sem internet.
-- [CRM](https://www.cpdtech.com.br/demo/crm): mostra quem parou de comprar e para quem ligar hoje.
-- [Atendimento](https://www.cpdtech.com.br/demo/sac): cada reclamação ou troca vira um caso com prazo.
-- [Marketing](https://www.cpdtech.com.br/demo/marketing): mostra quanto custa cada cliente novo, por canal de anúncio.
-- [Radar de Preços](https://www.cpdtech.com.br/demo/radar): mostra quem anuncia abaixo do preço mínimo, com prova.
-- [Loja virtual](https://www.cpdtech.com.br/demo/sites): a loja da marca na internet, com o painel de pedidos e estoque.
 
 ## Código aberto
 
